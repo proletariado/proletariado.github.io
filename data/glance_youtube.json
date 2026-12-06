@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-05T14:34:19+00:00",
+  "updated": "2026-12-06T14:34:07+00:00",
   "channels": {
     "UClt01z1wHHT7c5lKcU8pxRQ": {
       "name": "hbomberguy",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
         {
           "id": "yDp3cB5fHXQ",
@@ -114,7 +114,7 @@
     },
     "UCj74rJ9Lgl3WTngq675wxKg": {
       "name": "Noodle",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
         {
           "id": "SmA0cV9_vco",
@@ -225,7 +225,7 @@
     },
     "UCMAJEIm9a_NGhD7BgWDMoXw": {
       "name": "Jimmy McGee",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
         {
           "id": "rutDpTwztaY",
@@ -336,7 +336,7 @@
     },
     "UCyNtlmLB73-7gtlBz00XOQQ": {
       "name": "Folding Ideas",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
         {
           "id": "29K0R5S-v_k",
@@ -447,7 +447,7 @@
     },
     "UCSdma21fnJzgmPodhC9SJ3g": {
       "name": "NakeyJakey",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
         {
           "id": "cj9MZ3xItao",
@@ -558,7 +558,7 @@
     },
     "UCBtWQTdJwOwC1YJPyCeugIg": {
       "name": "Comedy Without Errors",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
         {
           "id": "LPQI3v9eeAs",
@@ -669,7 +669,7 @@
     },
     "UCDJACu5LRKWE7sqagICB-ew": {
       "name": "Spice8Rack",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
         {
           "id": "sc0wvKi9HLw",
@@ -780,7 +780,7 @@
     },
     "UCJ6o36XL0CpYb6U5dNBiXHQ": {
       "name": "Shaun",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
         {
           "id": "dv0XY48b4Kc",
@@ -891,7 +891,7 @@
     },
     "UCCT8a7d6S6RJUivBgNRsiYg": {
       "name": "Three Arrows",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
         {
           "id": "WD9skgXCd8k",
@@ -1002,8 +1002,15 @@
     },
     "UCo8186mZYAY49flt6HkbqlQ": {
       "name": "Leon Massey",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
+        {
+          "id": "e1nq1LjCEcg",
+          "title": "Will The Secret Ever Be Solved",
+          "published": "2026-12-05T16:30:31+00:00",
+          "url": "https://www.youtube.com/watch?v=e1nq1LjCEcg",
+          "thumbnail": "https://i.ytimg.com/vi/e1nq1LjCEcg/hqdefault.jpg"
+        },
         {
           "id": "IdPuXWIPLMg",
           "title": "Three - The Machine That Took Over Tekken",
@@ -1101,19 +1108,12 @@
           "published": "2023-08-18T16:15:07+00:00",
           "url": "https://www.youtube.com/watch?v=nOsOmGZqVlo",
           "thumbnail": "https://i.ytimg.com/vi/nOsOmGZqVlo/hqdefault.jpg"
-        },
-        {
-          "id": "gxk0NksuDjY",
-          "title": "What happened to the Power Weapon?",
-          "published": "2023-07-13T16:30:13+00:00",
-          "url": "https://www.youtube.com/watch?v=gxk0NksuDjY",
-          "thumbnail": "https://i.ytimg.com/vi/gxk0NksuDjY/hqdefault.jpg"
         }
       ]
     },
     "UCeDKIj0G5XbultKOQnacu_w": {
       "name": "José",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
         {
           "id": "AgqlUn7Tl1w",
@@ -1224,7 +1224,7 @@
     },
     "UCrr7y8rEXb7_RiVniwvzk9w": {
       "name": "Thought Slime",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
         {
           "id": "AY8rOtRiNHg",
@@ -1335,7 +1335,7 @@
     },
     "UC358urzyldvD78E9o2sR-Og": {
       "name": "The Leftist Cooks",
-      "fetched_at": "2026-12-05T14:34:19+00:00",
+      "fetched_at": "2026-12-06T14:34:07+00:00",
       "videos": [
         {
           "id": "K35FtbuyTh4",
@@ -1446,6 +1446,15 @@
     }
   },
   "videos": [
+    {
+      "id": "e1nq1LjCEcg",
+      "title": "Will The Secret Ever Be Solved",
+      "published": "2026-12-05T16:30:31+00:00",
+      "url": "https://www.youtube.com/watch?v=e1nq1LjCEcg",
+      "thumbnail": "https://i.ytimg.com/vi/e1nq1LjCEcg/hqdefault.jpg",
+      "channel": "Leon Massey",
+      "channel_id": "UCo8186mZYAY49flt6HkbqlQ"
+    },
     {
       "id": "cj9MZ3xItao",
       "title": "It's getting hard to ignore AI",
@@ -1796,15 +1805,6 @@
       "thumbnail": "https://i.ytimg.com/vi/0vHKo55BoyI/hqdefault.jpg",
       "channel": "Thought Slime",
       "channel_id": "UCrr7y8rEXb7_RiVniwvzk9w"
-    },
-    {
-      "id": "4JghX1MBU68",
-      "title": "Revolution, Fascism, & Magic: The Gathering | Aetherdrift",
-      "published": "2025-12-21T19:03:54+00:00",
-      "url": "https://www.youtube.com/watch?v=4JghX1MBU68",
-      "thumbnail": "https://i.ytimg.com/vi/4JghX1MBU68/hqdefault.jpg",
-      "channel": "Spice8Rack",
-      "channel_id": "UCDJACu5LRKWE7sqagICB-ew"
     }
   ]
 }

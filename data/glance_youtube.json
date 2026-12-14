@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-13T20:08:02+00:00",
+  "updated": "2026-12-14T23:01:30+00:00",
   "channels": {
     "UClt01z1wHHT7c5lKcU8pxRQ": {
       "name": "hbomberguy",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
         {
           "id": "yDp3cB5fHXQ",
@@ -114,7 +114,7 @@
     },
     "UCj74rJ9Lgl3WTngq675wxKg": {
       "name": "Noodle",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
         {
           "id": "SmA0cV9_vco",
@@ -225,7 +225,7 @@
     },
     "UCMAJEIm9a_NGhD7BgWDMoXw": {
       "name": "Jimmy McGee",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
         {
           "id": "rutDpTwztaY",
@@ -336,7 +336,7 @@
     },
     "UCyNtlmLB73-7gtlBz00XOQQ": {
       "name": "Folding Ideas",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
         {
           "id": "29K0R5S-v_k",
@@ -447,7 +447,7 @@
     },
     "UCSdma21fnJzgmPodhC9SJ3g": {
       "name": "NakeyJakey",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
         {
           "id": "cj9MZ3xItao",
@@ -558,7 +558,7 @@
     },
     "UCBtWQTdJwOwC1YJPyCeugIg": {
       "name": "Comedy Without Errors",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
         {
           "id": "LPQI3v9eeAs",
@@ -669,7 +669,7 @@
     },
     "UCDJACu5LRKWE7sqagICB-ew": {
       "name": "Spice8Rack",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
         {
           "id": "sc0wvKi9HLw",
@@ -780,8 +780,15 @@
     },
     "UCJ6o36XL0CpYb6U5dNBiXHQ": {
       "name": "Shaun",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
+        {
+          "id": "VBvVtSueXxI",
+          "title": "In light of recent events...",
+          "published": "2026-12-14T09:24:37+00:00",
+          "url": "https://www.youtube.com/watch?v=VBvVtSueXxI",
+          "thumbnail": "https://i.ytimg.com/vi/VBvVtSueXxI/hqdefault.jpg"
+        },
         {
           "id": "dv0XY48b4Kc",
           "title": "Are the Starship Troopers Nazis?",
@@ -879,19 +886,12 @@
           "published": "2021-12-03T20:12:08+00:00",
           "url": "https://www.youtube.com/watch?v=qfjTG6SVjmQ",
           "thumbnail": "https://i.ytimg.com/vi/qfjTG6SVjmQ/hqdefault.jpg"
-        },
-        {
-          "id": "b4buJMMiwcg",
-          "title": "Response to BBC transphobia",
-          "published": "2021-11-12T14:46:03+00:00",
-          "url": "https://www.youtube.com/watch?v=b4buJMMiwcg",
-          "thumbnail": "https://i.ytimg.com/vi/b4buJMMiwcg/hqdefault.jpg"
         }
       ]
     },
     "UCCT8a7d6S6RJUivBgNRsiYg": {
       "name": "Three Arrows",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
         {
           "id": "WD9skgXCd8k",
@@ -1002,7 +1002,7 @@
     },
     "UCo8186mZYAY49flt6HkbqlQ": {
       "name": "Leon Massey",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
         {
           "id": "e1nq1LjCEcg",
@@ -1113,7 +1113,7 @@
     },
     "UCeDKIj0G5XbultKOQnacu_w": {
       "name": "José",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
         {
           "id": "AgqlUn7Tl1w",
@@ -1224,7 +1224,7 @@
     },
     "UCrr7y8rEXb7_RiVniwvzk9w": {
       "name": "Thought Slime",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
         {
           "id": "AY8rOtRiNHg",
@@ -1335,7 +1335,7 @@
     },
     "UC358urzyldvD78E9o2sR-Og": {
       "name": "The Leftist Cooks",
-      "fetched_at": "2026-12-13T20:08:02+00:00",
+      "fetched_at": "2026-12-14T23:01:30+00:00",
       "videos": [
         {
           "id": "K35FtbuyTh4",
@@ -1446,6 +1446,15 @@
     }
   },
   "videos": [
+    {
+      "id": "VBvVtSueXxI",
+      "title": "In light of recent events...",
+      "published": "2026-12-14T09:24:37+00:00",
+      "url": "https://www.youtube.com/watch?v=VBvVtSueXxI",
+      "thumbnail": "https://i.ytimg.com/vi/VBvVtSueXxI/hqdefault.jpg",
+      "channel": "Shaun",
+      "channel_id": "UCJ6o36XL0CpYb6U5dNBiXHQ"
+    },
     {
       "id": "e1nq1LjCEcg",
       "title": "Will The Secret Ever Be Solved",
@@ -1796,15 +1805,6 @@
       "thumbnail": "https://i.ytimg.com/vi/i5m-RHS1fU0/hqdefault.jpg",
       "channel": "Folding Ideas",
       "channel_id": "UCyNtlmLB73-7gtlBz00XOQQ"
-    },
-    {
-      "id": "0vHKo55BoyI",
-      "title": "Why is Andy Ngo afraid of frogs?",
-      "published": "2025-12-22T15:23:59+00:00",
-      "url": "https://www.youtube.com/watch?v=0vHKo55BoyI",
-      "thumbnail": "https://i.ytimg.com/vi/0vHKo55BoyI/hqdefault.jpg",
-      "channel": "Thought Slime",
-      "channel_id": "UCrr7y8rEXb7_RiVniwvzk9w"
     }
   ]
 }

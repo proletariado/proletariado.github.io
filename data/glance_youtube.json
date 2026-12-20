@@ -1,10 +1,17 @@
 {
-  "updated": "2026-12-19T10:54:13+00:00",
+  "updated": "2026-12-20T10:57:54+00:00",
   "channels": {
     "UClt01z1wHHT7c5lKcU8pxRQ": {
       "name": "hbomberguy",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
+        {
+          "id": "5Xhs11FMI0w",
+          "title": "Adobe Must Die.",
+          "published": "2026-12-20T01:59:11+00:00",
+          "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+          "thumbnail": "https://i.ytimg.com/vi/5Xhs11FMI0w/hqdefault.jpg"
+        },
         {
           "id": "yDp3cB5fHXQ",
           "title": "Plagiarism and You(Tube)",
@@ -102,19 +109,12 @@
           "published": "2019-01-15T03:46:36+00:00",
           "url": "https://www.youtube.com/watch?v=WIM-GKRS9Vk",
           "thumbnail": "https://i.ytimg.com/vi/WIM-GKRS9Vk/hqdefault.jpg"
-        },
-        {
-          "id": "2gFsOoKAHZg",
-          "title": "Flat Earth: A Measured Response",
-          "published": "2018-12-31T22:57:42+00:00",
-          "url": "https://www.youtube.com/watch?v=2gFsOoKAHZg",
-          "thumbnail": "https://i.ytimg.com/vi/2gFsOoKAHZg/hqdefault.jpg"
         }
       ]
     },
     "UCj74rJ9Lgl3WTngq675wxKg": {
       "name": "Noodle",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
         {
           "id": "SmA0cV9_vco",
@@ -225,7 +225,7 @@
     },
     "UCMAJEIm9a_NGhD7BgWDMoXw": {
       "name": "Jimmy McGee",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
         {
           "id": "rutDpTwztaY",
@@ -336,7 +336,7 @@
     },
     "UCyNtlmLB73-7gtlBz00XOQQ": {
       "name": "Folding Ideas",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
         {
           "id": "29K0R5S-v_k",
@@ -447,7 +447,7 @@
     },
     "UCSdma21fnJzgmPodhC9SJ3g": {
       "name": "NakeyJakey",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
         {
           "id": "cj9MZ3xItao",
@@ -558,7 +558,7 @@
     },
     "UCBtWQTdJwOwC1YJPyCeugIg": {
       "name": "Comedy Without Errors",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
         {
           "id": "LPQI3v9eeAs",
@@ -669,7 +669,7 @@
     },
     "UCDJACu5LRKWE7sqagICB-ew": {
       "name": "Spice8Rack",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
         {
           "id": "sc0wvKi9HLw",
@@ -780,15 +780,8 @@
     },
     "UCJ6o36XL0CpYb6U5dNBiXHQ": {
       "name": "Shaun",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
-        {
-          "id": "VBvVtSueXxI",
-          "title": "In light of recent events...",
-          "published": "2026-12-14T09:24:37+00:00",
-          "url": "https://www.youtube.com/watch?v=VBvVtSueXxI",
-          "thumbnail": "https://i.ytimg.com/vi/VBvVtSueXxI/hqdefault.jpg"
-        },
         {
           "id": "dv0XY48b4Kc",
           "title": "Are the Starship Troopers Nazis?",
@@ -886,12 +879,19 @@
           "published": "2021-12-03T20:12:08+00:00",
           "url": "https://www.youtube.com/watch?v=qfjTG6SVjmQ",
           "thumbnail": "https://i.ytimg.com/vi/qfjTG6SVjmQ/hqdefault.jpg"
+        },
+        {
+          "id": "b4buJMMiwcg",
+          "title": "Response to BBC transphobia",
+          "published": "2021-11-12T14:46:03+00:00",
+          "url": "https://www.youtube.com/watch?v=b4buJMMiwcg",
+          "thumbnail": "https://i.ytimg.com/vi/b4buJMMiwcg/hqdefault.jpg"
         }
       ]
     },
     "UCCT8a7d6S6RJUivBgNRsiYg": {
       "name": "Three Arrows",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
         {
           "id": "WD9skgXCd8k",
@@ -1002,7 +1002,7 @@
     },
     "UCo8186mZYAY49flt6HkbqlQ": {
       "name": "Leon Massey",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
         {
           "id": "e1nq1LjCEcg",
@@ -1113,8 +1113,15 @@
     },
     "UCeDKIj0G5XbultKOQnacu_w": {
       "name": "José",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
+        {
+          "id": "mYxpGKsf8xg",
+          "title": "I Want to Go to There: A 30 Rock Retrospective",
+          "published": "2026-12-19T17:25:49+00:00",
+          "url": "https://www.youtube.com/watch?v=mYxpGKsf8xg",
+          "thumbnail": "https://i.ytimg.com/vi/mYxpGKsf8xg/hqdefault.jpg"
+        },
         {
           "id": "AgqlUn7Tl1w",
           "title": "The Boring Bigotry of the Daily Wire's Run Hide Fight: Infidels",
@@ -1212,19 +1219,12 @@
           "published": "2025-09-13T15:54:35+00:00",
           "url": "https://www.youtube.com/watch?v=p6ZRMbgNzik",
           "thumbnail": "https://i.ytimg.com/vi/p6ZRMbgNzik/hqdefault.jpg"
-        },
-        {
-          "id": "fLSALy_FbqU",
-          "title": "A Response to Matt Walsh's \"Proof For Your Liberal Friend\" Series",
-          "published": "2025-08-09T15:35:03+00:00",
-          "url": "https://www.youtube.com/watch?v=fLSALy_FbqU",
-          "thumbnail": "https://i.ytimg.com/vi/fLSALy_FbqU/hqdefault.jpg"
         }
       ]
     },
     "UCrr7y8rEXb7_RiVniwvzk9w": {
       "name": "Thought Slime",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
         {
           "id": "AY8rOtRiNHg",
@@ -1335,7 +1335,7 @@
     },
     "UC358urzyldvD78E9o2sR-Og": {
       "name": "The Leftist Cooks",
-      "fetched_at": "2026-12-19T10:54:13+00:00",
+      "fetched_at": "2026-12-20T10:57:54+00:00",
       "videos": [
         {
           "id": "K35FtbuyTh4",
@@ -1447,13 +1447,22 @@
   },
   "videos": [
     {
-      "id": "VBvVtSueXxI",
-      "title": "In light of recent events...",
-      "published": "2026-12-14T09:24:37+00:00",
-      "url": "https://www.youtube.com/watch?v=VBvVtSueXxI",
-      "thumbnail": "https://i.ytimg.com/vi/VBvVtSueXxI/hqdefault.jpg",
-      "channel": "Shaun",
-      "channel_id": "UCJ6o36XL0CpYb6U5dNBiXHQ"
+      "id": "5Xhs11FMI0w",
+      "title": "Adobe Must Die.",
+      "published": "2026-12-20T01:59:11+00:00",
+      "url": "https://www.youtube.com/watch?v=5Xhs11FMI0w",
+      "thumbnail": "https://i.ytimg.com/vi/5Xhs11FMI0w/hqdefault.jpg",
+      "channel": "hbomberguy",
+      "channel_id": "UClt01z1wHHT7c5lKcU8pxRQ"
+    },
+    {
+      "id": "mYxpGKsf8xg",
+      "title": "I Want to Go to There: A 30 Rock Retrospective",
+      "published": "2026-12-19T17:25:49+00:00",
+      "url": "https://www.youtube.com/watch?v=mYxpGKsf8xg",
+      "thumbnail": "https://i.ytimg.com/vi/mYxpGKsf8xg/hqdefault.jpg",
+      "channel": "José",
+      "channel_id": "UCeDKIj0G5XbultKOQnacu_w"
     },
     {
       "id": "e1nq1LjCEcg",
@@ -1796,15 +1805,6 @@
       "thumbnail": "https://i.ytimg.com/vi/1yaGk9mxAMw/hqdefault.jpg",
       "channel": "José",
       "channel_id": "UCeDKIj0G5XbultKOQnacu_w"
-    },
-    {
-      "id": "i5m-RHS1fU0",
-      "title": "This Is How You Get JARHEAD Sequels",
-      "published": "2026-01-09T23:35:54+00:00",
-      "url": "https://www.youtube.com/watch?v=i5m-RHS1fU0",
-      "thumbnail": "https://i.ytimg.com/vi/i5m-RHS1fU0/hqdefault.jpg",
-      "channel": "Folding Ideas",
-      "channel_id": "UCyNtlmLB73-7gtlBz00XOQQ"
     }
   ]
 }

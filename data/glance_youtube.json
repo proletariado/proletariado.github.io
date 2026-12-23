@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-22T12:51:37+00:00",
+  "updated": "2026-12-23T12:31:23+00:00",
   "channels": {
     "UClt01z1wHHT7c5lKcU8pxRQ": {
       "name": "hbomberguy",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
         {
           "id": "5Xhs11FMI0w",
@@ -114,7 +114,7 @@
     },
     "UCj74rJ9Lgl3WTngq675wxKg": {
       "name": "Noodle",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
         {
           "id": "SmA0cV9_vco",
@@ -225,7 +225,7 @@
     },
     "UCMAJEIm9a_NGhD7BgWDMoXw": {
       "name": "Jimmy McGee",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
         {
           "id": "rutDpTwztaY",
@@ -336,7 +336,7 @@
     },
     "UCyNtlmLB73-7gtlBz00XOQQ": {
       "name": "Folding Ideas",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
         {
           "id": "29K0R5S-v_k",
@@ -447,7 +447,7 @@
     },
     "UCSdma21fnJzgmPodhC9SJ3g": {
       "name": "NakeyJakey",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
         {
           "id": "cj9MZ3xItao",
@@ -558,7 +558,7 @@
     },
     "UCBtWQTdJwOwC1YJPyCeugIg": {
       "name": "Comedy Without Errors",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
         {
           "id": "LPQI3v9eeAs",
@@ -669,7 +669,7 @@
     },
     "UCDJACu5LRKWE7sqagICB-ew": {
       "name": "Spice8Rack",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
         {
           "id": "sc0wvKi9HLw",
@@ -780,7 +780,7 @@
     },
     "UCJ6o36XL0CpYb6U5dNBiXHQ": {
       "name": "Shaun",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
         {
           "id": "dv0XY48b4Kc",
@@ -891,7 +891,7 @@
     },
     "UCCT8a7d6S6RJUivBgNRsiYg": {
       "name": "Three Arrows",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
         {
           "id": "WD9skgXCd8k",
@@ -1002,7 +1002,7 @@
     },
     "UCo8186mZYAY49flt6HkbqlQ": {
       "name": "Leon Massey",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
         {
           "id": "e1nq1LjCEcg",
@@ -1113,7 +1113,7 @@
     },
     "UCeDKIj0G5XbultKOQnacu_w": {
       "name": "José",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
         {
           "id": "mYxpGKsf8xg",
@@ -1224,8 +1224,15 @@
     },
     "UCrr7y8rEXb7_RiVniwvzk9w": {
       "name": "Thought Slime",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
+        {
+          "id": "oN5MFJb8I_0",
+          "title": "Should we be teaching fruit flies to play Minecraft?",
+          "published": "2026-12-22T16:46:16+00:00",
+          "url": "https://www.youtube.com/watch?v=oN5MFJb8I_0",
+          "thumbnail": "https://i.ytimg.com/vi/oN5MFJb8I_0/hqdefault.jpg"
+        },
         {
           "id": "AY8rOtRiNHg",
           "title": "What can we learn from Anakin posting?",
@@ -1323,19 +1330,12 @@
           "published": "2024-08-09T18:46:44+00:00",
           "url": "https://www.youtube.com/watch?v=xLBPP51n17A",
           "thumbnail": "https://i.ytimg.com/vi/xLBPP51n17A/hqdefault.jpg"
-        },
-        {
-          "id": "-2ZaH8wlSQI",
-          "title": "Zionists are Crybabies",
-          "published": "2024-05-21T17:24:49+00:00",
-          "url": "https://www.youtube.com/watch?v=-2ZaH8wlSQI",
-          "thumbnail": "https://i.ytimg.com/vi/-2ZaH8wlSQI/hqdefault.jpg"
         }
       ]
     },
     "UC358urzyldvD78E9o2sR-Og": {
       "name": "The Leftist Cooks",
-      "fetched_at": "2026-12-22T12:51:37+00:00",
+      "fetched_at": "2026-12-23T12:31:23+00:00",
       "videos": [
         {
           "id": "K35FtbuyTh4",
@@ -1446,6 +1446,15 @@
     }
   },
   "videos": [
+    {
+      "id": "oN5MFJb8I_0",
+      "title": "Should we be teaching fruit flies to play Minecraft?",
+      "published": "2026-12-22T16:46:16+00:00",
+      "url": "https://www.youtube.com/watch?v=oN5MFJb8I_0",
+      "thumbnail": "https://i.ytimg.com/vi/oN5MFJb8I_0/hqdefault.jpg",
+      "channel": "Thought Slime",
+      "channel_id": "UCrr7y8rEXb7_RiVniwvzk9w"
+    },
     {
       "id": "5Xhs11FMI0w",
       "title": "Adobe Must Die.",
@@ -1796,15 +1805,6 @@
       "thumbnail": "https://i.ytimg.com/vi/TvC5Awau7rU/hqdefault.jpg",
       "channel": "Spice8Rack",
       "channel_id": "UCDJACu5LRKWE7sqagICB-ew"
-    },
-    {
-      "id": "1yaGk9mxAMw",
-      "title": "Pretty, Pretty, Pretty Good: A Curb Your Enthusiasm Retrospective",
-      "published": "2026-01-10T18:21:45+00:00",
-      "url": "https://www.youtube.com/watch?v=1yaGk9mxAMw",
-      "thumbnail": "https://i.ytimg.com/vi/1yaGk9mxAMw/hqdefault.jpg",
-      "channel": "José",
-      "channel_id": "UCeDKIj0G5XbultKOQnacu_w"
     }
   ]
 }

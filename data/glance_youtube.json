@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-24T12:40:07+00:00",
+  "updated": "2026-12-25T12:26:48+00:00",
   "channels": {
     "UClt01z1wHHT7c5lKcU8pxRQ": {
       "name": "hbomberguy",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
         {
           "id": "5Xhs11FMI0w",
@@ -114,7 +114,7 @@
     },
     "UCj74rJ9Lgl3WTngq675wxKg": {
       "name": "Noodle",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
         {
           "id": "SmA0cV9_vco",
@@ -225,7 +225,7 @@
     },
     "UCMAJEIm9a_NGhD7BgWDMoXw": {
       "name": "Jimmy McGee",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
         {
           "id": "rutDpTwztaY",
@@ -336,8 +336,15 @@
     },
     "UCyNtlmLB73-7gtlBz00XOQQ": {
       "name": "Folding Ideas",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
+        {
+          "id": "cw1-W_V0Afw",
+          "title": "The $3,870,000,000,000 Heist",
+          "published": "2026-12-24T21:13:06+00:00",
+          "url": "https://www.youtube.com/watch?v=cw1-W_V0Afw",
+          "thumbnail": "https://i.ytimg.com/vi/cw1-W_V0Afw/hqdefault.jpg"
+        },
         {
           "id": "29K0R5S-v_k",
           "title": "Belle and the Meaning of Place",
@@ -435,19 +442,12 @@
           "published": "2022-09-27T17:53:34+00:00",
           "url": "https://www.youtube.com/watch?v=biYciU1uiUw",
           "thumbnail": "https://i.ytimg.com/vi/biYciU1uiUw/hqdefault.jpg"
-        },
-        {
-          "id": "YQ_xWvX1n9g",
-          "title": "Line Goes Up – The Problem With NFTs",
-          "published": "2022-01-21T17:00:03+00:00",
-          "url": "https://www.youtube.com/watch?v=YQ_xWvX1n9g",
-          "thumbnail": "https://i.ytimg.com/vi/YQ_xWvX1n9g/hqdefault.jpg"
         }
       ]
     },
     "UCSdma21fnJzgmPodhC9SJ3g": {
       "name": "NakeyJakey",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
         {
           "id": "cj9MZ3xItao",
@@ -558,7 +558,7 @@
     },
     "UCBtWQTdJwOwC1YJPyCeugIg": {
       "name": "Comedy Without Errors",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
         {
           "id": "LPQI3v9eeAs",
@@ -669,7 +669,7 @@
     },
     "UCDJACu5LRKWE7sqagICB-ew": {
       "name": "Spice8Rack",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
         {
           "id": "sc0wvKi9HLw",
@@ -780,7 +780,7 @@
     },
     "UCJ6o36XL0CpYb6U5dNBiXHQ": {
       "name": "Shaun",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
         {
           "id": "dv0XY48b4Kc",
@@ -891,7 +891,7 @@
     },
     "UCCT8a7d6S6RJUivBgNRsiYg": {
       "name": "Three Arrows",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
         {
           "id": "WD9skgXCd8k",
@@ -1002,7 +1002,7 @@
     },
     "UCo8186mZYAY49flt6HkbqlQ": {
       "name": "Leon Massey",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
         {
           "id": "e1nq1LjCEcg",
@@ -1113,7 +1113,7 @@
     },
     "UCeDKIj0G5XbultKOQnacu_w": {
       "name": "José",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
         {
           "id": "mYxpGKsf8xg",
@@ -1224,7 +1224,7 @@
     },
     "UCrr7y8rEXb7_RiVniwvzk9w": {
       "name": "Thought Slime",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
         {
           "id": "oN5MFJb8I_0",
@@ -1335,7 +1335,7 @@
     },
     "UC358urzyldvD78E9o2sR-Og": {
       "name": "The Leftist Cooks",
-      "fetched_at": "2026-12-24T12:40:07+00:00",
+      "fetched_at": "2026-12-25T12:26:48+00:00",
       "videos": [
         {
           "id": "K35FtbuyTh4",
@@ -1446,6 +1446,15 @@
     }
   },
   "videos": [
+    {
+      "id": "cw1-W_V0Afw",
+      "title": "The $3,870,000,000,000 Heist",
+      "published": "2026-12-24T21:13:06+00:00",
+      "url": "https://www.youtube.com/watch?v=cw1-W_V0Afw",
+      "thumbnail": "https://i.ytimg.com/vi/cw1-W_V0Afw/hqdefault.jpg",
+      "channel": "Folding Ideas",
+      "channel_id": "UCyNtlmLB73-7gtlBz00XOQQ"
+    },
     {
       "id": "oN5MFJb8I_0",
       "title": "Should we be teaching fruit flies to play Minecraft?",
@@ -1796,15 +1805,6 @@
       "thumbnail": "https://i.ytimg.com/vi/c7WqVx9x89s/hqdefault.jpg",
       "channel": "Folding Ideas",
       "channel_id": "UCyNtlmLB73-7gtlBz00XOQQ"
-    },
-    {
-      "id": "TvC5Awau7rU",
-      "title": "The Gameplay, Art, & Lore of Lorwyn Eclipsed Prerelease",
-      "published": "2026-01-15T17:52:11+00:00",
-      "url": "https://www.youtube.com/watch?v=TvC5Awau7rU",
-      "thumbnail": "https://i.ytimg.com/vi/TvC5Awau7rU/hqdefault.jpg",
-      "channel": "Spice8Rack",
-      "channel_id": "UCDJACu5LRKWE7sqagICB-ew"
     }
   ]
 }

@@ -1,9 +1,9 @@
 {
-  "updated": "2026-12-26T11:48:52+00:00",
+  "updated": "2026-12-27T11:55:58+00:00",
   "channels": {
     "UClt01z1wHHT7c5lKcU8pxRQ": {
       "name": "hbomberguy",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
         {
           "id": "5Xhs11FMI0w",
@@ -114,8 +114,15 @@
     },
     "UCj74rJ9Lgl3WTngq675wxKg": {
       "name": "Noodle",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
+        {
+          "id": "Zy65ejX3lcA",
+          "title": "I deleted my most viewed video because of AI",
+          "published": "2026-12-26T20:45:21+00:00",
+          "url": "https://www.youtube.com/watch?v=Zy65ejX3lcA",
+          "thumbnail": "https://i.ytimg.com/vi/Zy65ejX3lcA/hqdefault.jpg"
+        },
         {
           "id": "SmA0cV9_vco",
           "title": "I learned level design in a month to prove you wrong",
@@ -213,19 +220,12 @@
           "published": "2024-05-02T12:00:53+00:00",
           "url": "https://www.youtube.com/watch?v=p9w-VTOvPjI",
           "thumbnail": "https://i.ytimg.com/vi/p9w-VTOvPjI/hqdefault.jpg"
-        },
-        {
-          "id": "CbOXVhZK-wE",
-          "title": "WHY is this game so good and WHY does nobody know about it",
-          "published": "2024-03-22T10:58:16+00:00",
-          "url": "https://www.youtube.com/watch?v=CbOXVhZK-wE",
-          "thumbnail": "https://i.ytimg.com/vi/CbOXVhZK-wE/hqdefault.jpg"
         }
       ]
     },
     "UCMAJEIm9a_NGhD7BgWDMoXw": {
       "name": "Jimmy McGee",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
         {
           "id": "rutDpTwztaY",
@@ -336,7 +336,7 @@
     },
     "UCyNtlmLB73-7gtlBz00XOQQ": {
       "name": "Folding Ideas",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
         {
           "id": "cw1-W_V0Afw",
@@ -447,7 +447,7 @@
     },
     "UCSdma21fnJzgmPodhC9SJ3g": {
       "name": "NakeyJakey",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
         {
           "id": "cj9MZ3xItao",
@@ -558,7 +558,7 @@
     },
     "UCBtWQTdJwOwC1YJPyCeugIg": {
       "name": "Comedy Without Errors",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
         {
           "id": "LPQI3v9eeAs",
@@ -669,7 +669,7 @@
     },
     "UCDJACu5LRKWE7sqagICB-ew": {
       "name": "Spice8Rack",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
         {
           "id": "sc0wvKi9HLw",
@@ -780,7 +780,7 @@
     },
     "UCJ6o36XL0CpYb6U5dNBiXHQ": {
       "name": "Shaun",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
         {
           "id": "dv0XY48b4Kc",
@@ -891,7 +891,7 @@
     },
     "UCCT8a7d6S6RJUivBgNRsiYg": {
       "name": "Three Arrows",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
         {
           "id": "WD9skgXCd8k",
@@ -1002,7 +1002,7 @@
     },
     "UCo8186mZYAY49flt6HkbqlQ": {
       "name": "Leon Massey",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
         {
           "id": "e1nq1LjCEcg",
@@ -1113,7 +1113,7 @@
     },
     "UCeDKIj0G5XbultKOQnacu_w": {
       "name": "José",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
         {
           "id": "mYxpGKsf8xg",
@@ -1224,7 +1224,7 @@
     },
     "UCrr7y8rEXb7_RiVniwvzk9w": {
       "name": "Thought Slime",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
         {
           "id": "oN5MFJb8I_0",
@@ -1335,7 +1335,7 @@
     },
     "UC358urzyldvD78E9o2sR-Og": {
       "name": "The Leftist Cooks",
-      "fetched_at": "2026-12-26T11:48:52+00:00",
+      "fetched_at": "2026-12-27T11:55:58+00:00",
       "videos": [
         {
           "id": "K35FtbuyTh4",
@@ -1446,6 +1446,15 @@
     }
   },
   "videos": [
+    {
+      "id": "Zy65ejX3lcA",
+      "title": "I deleted my most viewed video because of AI",
+      "published": "2026-12-26T20:45:21+00:00",
+      "url": "https://www.youtube.com/watch?v=Zy65ejX3lcA",
+      "thumbnail": "https://i.ytimg.com/vi/Zy65ejX3lcA/hqdefault.jpg",
+      "channel": "Noodle",
+      "channel_id": "UCj74rJ9Lgl3WTngq675wxKg"
+    },
     {
       "id": "cw1-W_V0Afw",
       "title": "The $3,870,000,000,000 Heist",
@@ -1796,15 +1805,6 @@
       "thumbnail": "https://i.ytimg.com/vi/e6uwbE_pxCE/hqdefault.jpg",
       "channel": "Thought Slime",
       "channel_id": "UCrr7y8rEXb7_RiVniwvzk9w"
-    },
-    {
-      "id": "c7WqVx9x89s",
-      "title": "Ruminations on that DHS Penguin Tweet",
-      "published": "2026-01-26T23:15:34+00:00",
-      "url": "https://www.youtube.com/watch?v=c7WqVx9x89s",
-      "thumbnail": "https://i.ytimg.com/vi/c7WqVx9x89s/hqdefault.jpg",
-      "channel": "Folding Ideas",
-      "channel_id": "UCyNtlmLB73-7gtlBz00XOQQ"
     }
   ]
 }
